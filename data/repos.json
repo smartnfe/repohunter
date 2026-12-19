@@ -1,15 +1,15 @@
 {
     "_meta": {
-        "last_update": "2026-12-18",
+        "last_update": "2026-12-19",
         "sources": [
             "LINE Memo (curated)",
             "github.com/search"
         ],
-        "total_repos": 288,
+        "total_repos": 291,
         "curated_count": 22,
-        "fetched_count": 266,
-        "new_this_run": 0,
-        "next_fetch": "2026-12-19T14:46:16Z"
+        "fetched_count": 269,
+        "new_this_run": 3,
+        "next_fetch": "2026-12-20T13:54:58Z"
     },
     "repos": [
         {
@@ -51,7 +51,7 @@
             "category": "tool",
             "description_th": "ชุดเครื่องมือฟรีจาก Microsoft สำหรับปรับแต่งและเพิ่มความสะดวกในการใช้ Windows เช่น จัดหน้าต่าง ครอบหน้าจอ คัดลอกสี และอื่น ๆ อีกมาก",
             "created_at": "2019-05-01T17:44:02Z",
-            "pushed_at": "2026-12-18T12:27:22Z"
+            "pushed_at": "2026-12-18T16:41:07Z"
         },
         {
             "full_name": "Ebony-Vinyl/dsh-our-free-model",
@@ -82,8 +82,8 @@
             "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
             "description_th": "โปรเจกต์ AI โอเพนซอร์ส (เขียนด้วย Go)",
             "language": "Go",
-            "stargazers_count": 45779,
-            "forks_count": 16470,
+            "stargazers_count": 46526,
+            "forks_count": 16751,
             "html_url": "https://github.com/BaaRai/ARTEX",
             "topics": [
                 "ai",
@@ -109,7 +109,7 @@
             ],
             "category": "ai",
             "created_at": "2026-10-08T21:14:39Z",
-            "pushed_at": "2026-12-17T22:08:39Z"
+            "pushed_at": "2026-12-19T13:52:13Z"
         },
         {
             "full_name": "hypit-ai/hypit",
@@ -179,8 +179,8 @@
             "description": "Open-source plugin for designing and reviewing software with agents",
             "description_th": "เครื่องมือนักพัฒนา — โมเดลภาษาขนาดใหญ่ (LLM) · โอเพนซอร์ส (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 27561,
-            "forks_count": 2056,
+            "stargazers_count": 27619,
+            "forks_count": 2059,
             "html_url": "https://github.com/google/elephant-goldfish-model",
             "topics": [
                 "agent-skills",
@@ -202,7 +202,7 @@
             ],
             "category": "tool",
             "created_at": "2026-09-13T16:31:06Z",
-            "pushed_at": "2026-12-18T14:18:20Z"
+            "pushed_at": "2026-12-19T01:41:07Z"
         },
         {
             "full_name": "lidge-jun/opencodex",
@@ -261,8 +261,8 @@
             "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
             "description_th": "เครื่องมือนักพัฒนา — ตัวแก้ไขโค้ด · ฐานข้อมูล · เทอร์มินัล · เร็ว/ขยายระบบได้ (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 15546,
-            "forks_count": 1524,
+            "stargazers_count": 15718,
+            "forks_count": 1542,
             "html_url": "https://github.com/l0ng-ai/openidea",
             "topics": [
                 "code-editor",
@@ -283,7 +283,7 @@
             ],
             "category": "tool",
             "created_at": "2026-10-21T12:23:14Z",
-            "pushed_at": "2026-12-18T14:39:40Z"
+            "pushed_at": "2026-12-19T13:53:50Z"
         },
         {
             "full_name": "XiaomiMiMo/MiMo-Code",
@@ -353,15 +353,15 @@
             "category": "automation",
             "description_th": "เอเจนต์ AI สำหรับควบคุมเบราว์เซอร์อัตโนมัติจาก Vercel Labs สั่งงานเว็บด้วยภาษาธรรมชาติได้",
             "created_at": "2026-01-11T05:38:15Z",
-            "pushed_at": "2026-12-18T14:05:54Z"
+            "pushed_at": "2026-12-19T08:26:52Z"
         },
         {
             "full_name": "KKKKhazix/AIHOT",
             "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
             "description_th": "โปรเจกต์ AI โอเพนซอร์ส (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 12318,
-            "forks_count": 2815,
+            "stargazers_count": 12345,
+            "forks_count": 2817,
             "html_url": "https://github.com/KKKKhazix/AIHOT",
             "topics": [
                 "ai",
@@ -379,15 +379,15 @@
             ],
             "category": "ai",
             "created_at": "2026-09-28T23:40:05Z",
-            "pushed_at": "2026-12-18T00:05:01Z"
+            "pushed_at": "2026-12-19T10:27:15Z"
         },
         {
             "full_name": "wangzan101/Mika",
             "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
             "description_th": "เครื่องมืออัตโนมัติ — เอเจนต์ AI (เขียนด้วย Kotlin)",
             "language": "Kotlin",
-            "stargazers_count": 11689,
-            "forks_count": 2615,
+            "stargazers_count": 11754,
+            "forks_count": 2622,
             "html_url": "https://github.com/wangzan101/Mika",
             "topics": [
                 "accessibility",
@@ -401,7 +401,7 @@
             ],
             "category": "automation",
             "created_at": "2026-10-29T14:34:07Z",
-            "pushed_at": "2026-12-18T08:28:05Z"
+            "pushed_at": "2026-12-19T08:31:54Z"
         },
         {
             "full_name": "TencentCloud/Octop",
@@ -615,8 +615,8 @@
             "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
             "description_th": "เครื่องมือนักพัฒนา — เอเจนต์ AI · ช่วยเขียนโค้ด (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 9439,
-            "forks_count": 686,
+            "stargazers_count": 9478,
+            "forks_count": 689,
             "html_url": "https://github.com/microsoft/TokenEconomizer",
             "topics": [
                 "agentic-ai",
@@ -641,15 +641,15 @@
             ],
             "category": "tool",
             "created_at": "2026-10-13T04:16:50Z",
-            "pushed_at": "2026-12-18T07:39:15Z"
+            "pushed_at": "2026-12-18T23:52:36Z"
         },
         {
             "full_name": "vercel-labs/ui",
             "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
             "description_th": "โปรเจกต์ AI — เอเจนต์ AI · ไลบรารี (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 9134,
-            "forks_count": 343,
+            "stargazers_count": 9147,
+            "forks_count": 348,
             "html_url": "https://github.com/vercel-labs/ui",
             "topics": [
                 "accessibility",
@@ -672,15 +672,15 @@
             ],
             "category": "ai",
             "created_at": "2026-10-26T17:39:27Z",
-            "pushed_at": "2026-12-18T13:28:56Z"
+            "pushed_at": "2026-12-19T05:45:08Z"
         },
         {
             "full_name": "haydenschmitty/floorplan",
             "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
             "description_th": "เครื่องมือนักพัฒนา — โมเดล AI ชั้นนำ (เขียนด้วย JavaScript)",
             "language": "JavaScript",
-            "stargazers_count": 8466,
-            "forks_count": 800,
+            "stargazers_count": 8496,
+            "forks_count": 802,
             "html_url": "https://github.com/haydenschmitty/floorplan",
             "topics": [
                 "ai-coding",
@@ -702,37 +702,37 @@
         },
         {
             "full_name": "EL4CTEO/fast-anything",
-            "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+            "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
             "description_th": "เครื่องมือนักพัฒนา — เอเจนต์ AI · ช่วยเขียนโค้ด (เขียนด้วย Rust)",
             "language": "Rust",
-            "stargazers_count": 7861,
-            "forks_count": 625,
+            "stargazers_count": 7926,
+            "forks_count": 633,
             "html_url": "https://github.com/EL4CTEO/fast-anything",
             "topics": [
                 "agent-skills",
                 "ai-agents",
+                "benchmark",
                 "claude-code",
                 "claude-code-plugin",
+                "cli",
                 "codex",
                 "developer-tools",
-                "ffi",
                 "mcp",
                 "mcp-server",
-                "napi-rs",
-                "nodejs",
+                "memory-leak",
                 "optimization",
                 "performance",
+                "performance-testing",
                 "profiler",
-                "pyo3",
+                "profiling",
                 "python",
-                "rewrite-it-in-rust",
-                "ruby",
+                "regression-testing",
                 "rust",
                 "typescript"
             ],
             "category": "tool",
             "created_at": "2026-11-21T14:40:27Z",
-            "pushed_at": "2026-12-18T01:22:47Z"
+            "pushed_at": "2026-12-19T00:08:31Z"
         },
         {
             "full_name": "superdesigndev/treg",
@@ -764,8 +764,8 @@
             "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
             "description_th": "เครื่องมืออัตโนมัติ — เชื่อมต่อบริการแบบไม่ต้องเขียนโค้ด · เอเจนต์ AI · โอเพนซอร์ส (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 7724,
-            "forks_count": 1147,
+            "stargazers_count": 7777,
+            "forks_count": 1155,
             "html_url": "https://github.com/n8n-io/nod",
             "topics": [
                 "agents",
@@ -791,7 +791,7 @@
             ],
             "category": "automation",
             "created_at": "2026-09-25T13:46:42Z",
-            "pushed_at": "2026-12-18T14:41:33Z"
+            "pushed_at": "2026-12-19T10:59:11Z"
         },
         {
             "full_name": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -821,7 +821,7 @@
             "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
             "description_th": "เครื่องมืออัตโนมัติ — เอเจนต์ AI (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 7509,
+            "stargazers_count": 7522,
             "forks_count": 1365,
             "html_url": "https://github.com/KKKKhazix/agent-autoloop",
             "topics": [
@@ -846,7 +846,7 @@
             "description": "PRINTFILM: AI short-video marketing and AI short-drama creation platform",
             "description_th": "โปรเจกต์ AI โอเพนซอร์ส (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 7085,
+            "stargazers_count": 7086,
             "forks_count": 836,
             "html_url": "https://github.com/yi1108/printfilm",
             "topics": [
@@ -933,22 +933,6 @@
             "pushed_at": "2026-12-06T14:01:01Z"
         },
         {
-            "full_name": "monid-ai/monid",
-            "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
-            "description_th": "เครื่องมือนักพัฒนา — เอเจนต์ AI · เชื่อมต่อแชต (เขียนด้วย TypeScript)",
-            "language": "TypeScript",
-            "stargazers_count": 6201,
-            "forks_count": 845,
-            "html_url": "https://github.com/monid-ai/monid",
-            "topics": [
-                "ai-agents",
-                "developer-tools"
-            ],
-            "category": "tool",
-            "created_at": "2026-08-26T03:45:18Z",
-            "pushed_at": "2026-12-18T07:50:57Z"
-        },
-        {
             "full_name": "oomol-lab/open-connector",
             "description": "Open-source auth gateway connecting 1500+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
             "description_th": "เครื่องมืออัตโนมัติ — เอเจนต์ AI · MCP · เครื่องมือบรรทัดคำสั่ง · SDK (เขียนด้วย TypeScript)",
@@ -979,6 +963,22 @@
             "category": "automation",
             "created_at": "2026-06-29T10:49:36Z",
             "pushed_at": "2026-10-26T05:18:46Z"
+        },
+        {
+            "full_name": "monid-ai/monid",
+            "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
+            "description_th": "เครื่องมือนักพัฒนา — เอเจนต์ AI · เชื่อมต่อแชต (เขียนด้วย TypeScript)",
+            "language": "TypeScript",
+            "stargazers_count": 6013,
+            "forks_count": 821,
+            "html_url": "https://github.com/monid-ai/monid",
+            "topics": [
+                "ai-agents",
+                "developer-tools"
+            ],
+            "category": "tool",
+            "created_at": "2026-08-26T03:45:18Z",
+            "pushed_at": "2026-12-18T07:50:57Z"
         },
         {
             "full_name": "Tencent/LoopForge",
@@ -1015,36 +1015,12 @@
             "pushed_at": "2026-11-24T18:40:55Z"
         },
         {
-            "full_name": "totec448-spec/chat-on-steroids",
-            "description": "Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows.",
-            "description_th": "เครื่องมืออัตโนมัติ — เวิร์กโฟลว์ · ระบบหลายเอเจนต์ · เอเจนต์ AI · MCP (เขียนด้วย TypeScript)",
-            "language": "TypeScript",
-            "stargazers_count": 5970,
-            "forks_count": 774,
-            "html_url": "https://github.com/totec448-spec/chat-on-steroids",
-            "topics": [
-                "automation",
-                "chatgpt",
-                "chrome-extension",
-                "electron",
-                "linux",
-                "local-first",
-                "macos",
-                "mcp",
-                "multi-agent",
-                "windows"
-            ],
-            "category": "automation",
-            "created_at": "2026-08-22T14:16:24Z",
-            "pushed_at": "2026-12-18T09:35:03Z"
-        },
-        {
             "full_name": "INK-Q/agy-fast",
             "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
             "description_th": "เครื่องมือนักพัฒนา — เครื่องมือบรรทัดคำสั่ง · ตัวแก้ไขโค้ด · หน้าจอ/แดชบอร์ด · ส่วนขยาย (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 5938,
-            "forks_count": 293,
+            "stargazers_count": 5983,
+            "forks_count": 297,
             "html_url": "https://github.com/INK-Q/agy-fast",
             "topics": [
                 "ai-agent",
@@ -1073,6 +1049,53 @@
             "pushed_at": "2026-12-18T05:08:51Z"
         },
         {
+            "full_name": "totec448-spec/chat-on-steroids",
+            "description": "Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows.",
+            "description_th": "เครื่องมืออัตโนมัติ — เวิร์กโฟลว์ · ระบบหลายเอเจนต์ · เอเจนต์ AI · MCP (เขียนด้วย TypeScript)",
+            "language": "TypeScript",
+            "stargazers_count": 5975,
+            "forks_count": 773,
+            "html_url": "https://github.com/totec448-spec/chat-on-steroids",
+            "topics": [
+                "automation",
+                "chatgpt",
+                "chrome-extension",
+                "electron",
+                "linux",
+                "local-first",
+                "macos",
+                "mcp",
+                "multi-agent",
+                "windows"
+            ],
+            "category": "automation",
+            "created_at": "2026-08-22T14:16:24Z",
+            "pushed_at": "2026-12-18T20:55:31Z"
+        },
+        {
+            "full_name": "RMvdesi/obsidian-prism",
+            "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+            "description_th": "เครื่องมือนักพัฒนา — หน้าจอ/แดชบอร์ด (เขียนด้วย JavaScript)",
+            "language": "JavaScript",
+            "stargazers_count": 5960,
+            "forks_count": 281,
+            "html_url": "https://github.com/RMvdesi/obsidian-prism",
+            "topics": [
+                "antigravity",
+                "desktop-customization",
+                "developer-tools",
+                "gplv3",
+                "optical-ui",
+                "spring-animation",
+                "theme",
+                "ui-theme",
+                "webgl2"
+            ],
+            "category": "tool",
+            "created_at": "2026-11-17T02:50:21Z",
+            "pushed_at": "2026-12-17T07:51:32Z"
+        },
+        {
             "full_name": "microsoft/skill-recorder",
             "description": "Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio.",
             "description_th": "เครื่องมืออัตโนมัติ — ทำงานอัตโนมัติ · เครื่องมือบรรทัดคำสั่ง (เขียนด้วย TypeScript)",
@@ -1095,29 +1118,6 @@
             "category": "automation",
             "created_at": "2026-07-29T18:16:14Z",
             "pushed_at": "2026-11-25T11:44:37Z"
-        },
-        {
-            "full_name": "RMvdesi/obsidian-prism",
-            "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
-            "description_th": "เครื่องมือนักพัฒนา — หน้าจอ/แดชบอร์ด (เขียนด้วย JavaScript)",
-            "language": "JavaScript",
-            "stargazers_count": 5895,
-            "forks_count": 280,
-            "html_url": "https://github.com/RMvdesi/obsidian-prism",
-            "topics": [
-                "antigravity",
-                "desktop-customization",
-                "developer-tools",
-                "gplv3",
-                "optical-ui",
-                "spring-animation",
-                "theme",
-                "ui-theme",
-                "webgl2"
-            ],
-            "category": "tool",
-            "created_at": "2026-11-17T02:50:21Z",
-            "pushed_at": "2026-12-17T07:51:32Z"
         },
         {
             "full_name": "SenteLabsAI/OpenExecutive",
@@ -1223,12 +1223,39 @@
             "pushed_at": "2026-09-27T15:12:31Z"
         },
         {
+            "full_name": "sandbox-quantum/switch",
+            "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with any agent harness and any model.",
+            "description_th": "โปรเจกต์ AI — เอเจนต์ AI · เชื่อมต่อแชต · ติดตั้งเองได้ · โอเพนซอร์ส (เขียนด้วย Python)",
+            "language": "Python",
+            "stargazers_count": 4454,
+            "forks_count": 346,
+            "html_url": "https://github.com/sandbox-quantum/switch",
+            "topics": [
+                "agent-orchestration",
+                "ai",
+                "ai-agents",
+                "chatops",
+                "discord",
+                "langchain",
+                "mcp",
+                "microsoft-teams",
+                "multi-agent",
+                "open-source",
+                "openai",
+                "self-hosted",
+                "slack"
+            ],
+            "category": "ai",
+            "created_at": "2026-07-16T09:52:46Z",
+            "pushed_at": "2026-11-12T16:34:43Z"
+        },
+        {
             "full_name": "XinaTian/MROffice",
             "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
             "description_th": "โปรเจกต์ AI — โอเพนซอร์ส (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 4475,
-            "forks_count": 218,
+            "stargazers_count": 4402,
+            "forks_count": 206,
             "html_url": "https://github.com/XinaTian/MROffice",
             "topics": [
                 "ai",
@@ -1257,39 +1284,12 @@
             "pushed_at": "2026-12-12T22:50:01Z"
         },
         {
-            "full_name": "sandbox-quantum/switch",
-            "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with any agent harness and any model.",
-            "description_th": "โปรเจกต์ AI — เอเจนต์ AI · เชื่อมต่อแชต · ติดตั้งเองได้ · โอเพนซอร์ส (เขียนด้วย Python)",
-            "language": "Python",
-            "stargazers_count": 4454,
-            "forks_count": 346,
-            "html_url": "https://github.com/sandbox-quantum/switch",
-            "topics": [
-                "agent-orchestration",
-                "ai",
-                "ai-agents",
-                "chatops",
-                "discord",
-                "langchain",
-                "mcp",
-                "microsoft-teams",
-                "multi-agent",
-                "open-source",
-                "openai",
-                "self-hosted",
-                "slack"
-            ],
-            "category": "ai",
-            "created_at": "2026-07-16T09:52:46Z",
-            "pushed_at": "2026-11-12T16:34:43Z"
-        },
-        {
             "full_name": "kuafuai/andee",
             "description": "Andee lives on your phone or Mac and uses any app like you do—no integrations, no root, any model; memory and passwords never leave your device | Andee 住进你的手机或 Mac，像你一样操作任何 App——无需集成、无需 Root、支持任意模型，记忆和密码绝不离开设备。",
             "description_th": "โปรเจกต์ AI โอเพนซอร์ส (เขียนด้วย Kotlin)",
             "language": "Kotlin",
-            "stargazers_count": 4454,
-            "forks_count": 299,
+            "stargazers_count": 4316,
+            "forks_count": 298,
             "html_url": "https://github.com/kuafuai/andee",
             "topics": [
                 "agent",
@@ -1392,8 +1392,8 @@
             "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
             "description_th": "เครื่องมือนักพัฒนา — เครื่องมือบรรทัดคำสั่ง · เอเจนต์ AI · โมเดล AI ชั้นนำ (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 4111,
-            "forks_count": 256,
+            "stargazers_count": 4117,
+            "forks_count": 258,
             "html_url": "https://github.com/Nanako0129/sepia",
             "topics": [
                 "agent-skills",
@@ -1539,7 +1539,7 @@
             "description": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
             "description_th": "โปรเจกต์ AI — เอเจนต์ AI (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 3873,
+            "stargazers_count": 3874,
             "forks_count": 87,
             "html_url": "https://github.com/shadcn-ui/lint",
             "topics": [
@@ -1754,8 +1754,8 @@
             "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
             "description_th": "โปรเจกต์ AI — โอเพนซอร์ส (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 3522,
-            "forks_count": 257,
+            "stargazers_count": 3654,
+            "forks_count": 263,
             "html_url": "https://github.com/mrnote-ai/MRNote",
             "topics": [
                 "ai",
@@ -1861,7 +1861,7 @@
             "description": "Incremental rust builds up to 92x faster than cargo/rustc. Backed by Y Combinator (F26).",
             "description_th": "เครื่องมือนักพัฒนา โอเพนซอร์ส (เขียนด้วย Rust)",
             "language": "Rust",
-            "stargazers_count": 3389,
+            "stargazers_count": 3397,
             "forks_count": 129,
             "html_url": "https://github.com/indexable-inc/blaze",
             "topics": [
@@ -1883,7 +1883,7 @@
             "description": "Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.",
             "description_th": "เครื่องมือนักพัฒนา — เครื่องมือบรรทัดคำสั่ง · เอเจนต์ AI · ช่วยเขียนโค้ด (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 3382,
+            "stargazers_count": 3384,
             "forks_count": 255,
             "html_url": "https://github.com/dzhng/jevgrep",
             "topics": [
@@ -1985,8 +1985,8 @@
             "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
             "description_th": "เครื่องมืออัตโนมัติ โอเพนซอร์ส (เขียนด้วย JavaScript)",
             "language": "C",
-            "stargazers_count": 3206,
-            "forks_count": 736,
+            "stargazers_count": 3222,
+            "forks_count": 739,
             "html_url": "https://github.com/CzzzzzzJ/mdldm-maitian",
             "topics": [
                 "automation",
@@ -2213,6 +2213,37 @@
             "pushed_at": "2026-12-02T07:37:53Z"
         },
         {
+            "full_name": "JosssphZhou/poki",
+            "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+            "description_th": "เครื่องมืออัตโนมัติ — เอเจนต์ AI · MCP · เซิร์ฟเวอร์ (เขียนด้วย JavaScript)",
+            "language": "Swift",
+            "stargazers_count": 2825,
+            "forks_count": 390,
+            "html_url": "https://github.com/JosssphZhou/poki",
+            "topics": [
+                "ai-agents",
+                "ai-assistant",
+                "automation",
+                "claude-code",
+                "computer-use",
+                "gui-agent",
+                "ios",
+                "ios-app",
+                "iphone",
+                "llm",
+                "mcp",
+                "mobile-agent",
+                "model-context-protocol",
+                "open-source",
+                "phone-agent",
+                "swift",
+                "voice-assistant"
+            ],
+            "category": "automation",
+            "created_at": "2026-11-05T15:04:31Z",
+            "pushed_at": "2026-12-19T11:03:46Z"
+        },
+        {
             "full_name": "heygen-com/hyperframes",
             "description": "Video framework for AI-generated video",
             "language": "TypeScript",
@@ -2227,7 +2258,7 @@
             "category": "ai",
             "description_th": "เฟรมเวิร์กสร้างวิดีโอด้วย AI ประกอบฉาก แอนิเมชัน และเสียงได้จากโค้ด",
             "created_at": "2026-03-10T01:51:06Z",
-            "pushed_at": "2026-12-18T14:41:01Z"
+            "pushed_at": "2026-12-19T13:54:02Z"
         },
         {
             "full_name": "MIgHTy-alIeN/ethereum-flashloan-mev-bot",
@@ -2306,8 +2337,8 @@
             "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
             "description_th": "เครื่องมืออัตโนมัติ — เอเจนต์ AI · โมเดล AI ชั้นนำ · MCP · เครื่องมือบรรทัดคำสั่ง (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 2723,
-            "forks_count": 155,
+            "stargazers_count": 2750,
+            "forks_count": 158,
             "html_url": "https://github.com/andrew-babo/muse4ai",
             "topics": [
                 "agent-skills",
@@ -2333,38 +2364,7 @@
             ],
             "category": "automation",
             "created_at": "2026-11-03T17:45:18Z",
-            "pushed_at": "2026-12-18T07:43:23Z"
-        },
-        {
-            "full_name": "JosssphZhou/poki",
-            "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
-            "description_th": "เครื่องมืออัตโนมัติ — เอเจนต์ AI · MCP · เซิร์ฟเวอร์ (เขียนด้วย JavaScript)",
-            "language": "Swift",
-            "stargazers_count": 2711,
-            "forks_count": 374,
-            "html_url": "https://github.com/JosssphZhou/poki",
-            "topics": [
-                "ai-agents",
-                "ai-assistant",
-                "automation",
-                "claude-code",
-                "computer-use",
-                "gui-agent",
-                "ios",
-                "ios-app",
-                "iphone",
-                "llm",
-                "mcp",
-                "mobile-agent",
-                "model-context-protocol",
-                "open-source",
-                "phone-agent",
-                "swift",
-                "voice-assistant"
-            ],
-            "category": "automation",
-            "created_at": "2026-11-05T15:04:31Z",
-            "pushed_at": "2026-12-18T10:06:42Z"
+            "pushed_at": "2026-12-19T08:47:38Z"
         },
         {
             "full_name": "Alisa0808/vox-director",
@@ -2456,7 +2456,7 @@
             "description": "DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS；已适配 MiniMax Code（stdio MCP + Skill）。",
             "description_th": "เครื่องมืออัตโนมัติ — MCP · ส่วนขยาย (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 2556,
+            "stargazers_count": 2561,
             "forks_count": 132,
             "html_url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
             "topics": [
@@ -2479,7 +2479,7 @@
             "description": "See what is really inside macOS System Data and delete it item by item. A free menu bar app that explains every category and shows each command before it runs.",
             "description_th": "เครื่องมือนักพัฒนา — ฟรี (เขียนด้วย Swift)",
             "language": "Swift",
-            "stargazers_count": 2538,
+            "stargazers_count": 2540,
             "forks_count": 104,
             "html_url": "https://github.com/Jarvis322/macos-sysdata",
             "topics": [
@@ -2500,7 +2500,7 @@
             ],
             "category": "tool",
             "created_at": "2026-09-05T23:29:13Z",
-            "pushed_at": "2026-12-10T15:37:35Z"
+            "pushed_at": "2026-12-19T07:48:46Z"
         },
         {
             "full_name": "penecho/penecho",
@@ -2545,7 +2545,7 @@
             ],
             "category": "tool",
             "created_at": "2026-09-20T05:22:39Z",
-            "pushed_at": "2026-12-18T11:19:13Z"
+            "pushed_at": "2026-12-19T10:28:57Z"
         },
         {
             "full_name": "redhat-et/ripwire",
@@ -2615,7 +2615,7 @@
             "description": "Professional agent skills for screenwriting, television writing and dramaturgy",
             "description_th": "โปรเจกต์ AI — เอเจนต์ AI (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 2369,
+            "stargazers_count": 2375,
             "forks_count": 259,
             "html_url": "https://github.com/jtydhr88/screenwriting-skills",
             "topics": [
@@ -2632,7 +2632,7 @@
             "description_th": "โปรเจกต์ AI — ติดตั้งเองได้ (เขียนด้วย Python)",
             "language": "Python",
             "stargazers_count": 2354,
-            "forks_count": 701,
+            "forks_count": 702,
             "html_url": "https://github.com/haziqahmedqasmi/PeakCut",
             "topics": [
                 "ai",
@@ -2662,7 +2662,7 @@
             "description": "Choose, test and move an iPhone’s reported location. Available for independent sideloading.",
             "description_th": "เครื่องมือนักพัฒนา โอเพนซอร์ส",
             "language": "-",
-            "stargazers_count": 2343,
+            "stargazers_count": 2344,
             "forks_count": 372,
             "html_url": "https://github.com/seanhowarthdev/Roam-Control",
             "topics": [
@@ -2711,8 +2711,8 @@
             "description": "Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer.",
             "description_th": "โปรเจกต์ AI — เอเจนต์ AI (เขียนด้วย JavaScript)",
             "language": "JavaScript",
-            "stargazers_count": 2297,
-            "forks_count": 241,
+            "stargazers_count": 2309,
+            "forks_count": 242,
             "html_url": "https://github.com/Tejashmakwana/motionmaxxing",
             "topics": [
                 "agent-skills",
@@ -2733,7 +2733,7 @@
             "description": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.",
             "description_th": "โปรเจกต์ AI โอเพนซอร์ส (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 2293,
+            "stargazers_count": 2295,
             "forks_count": 674,
             "html_url": "https://github.com/zhuyansen/new-term-radar",
             "topics": [
@@ -2760,7 +2760,7 @@
             "description": "Your Cheat Sheet For AI Engineering Interviews at Top AI Companies - Questions and Answers.",
             "description_th": "โปรเจกต์ AI โอเพนซอร์ส (เขียนด้วย Markdown)",
             "language": "Markdown",
-            "stargazers_count": 2287,
+            "stargazers_count": 2288,
             "forks_count": 256,
             "html_url": "https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise",
             "topics": [
@@ -2777,7 +2777,7 @@
             ],
             "category": "ai",
             "created_at": "2026-09-19T04:14:43Z",
-            "pushed_at": "2026-12-16T01:53:21Z"
+            "pushed_at": "2026-12-19T01:59:18Z"
         },
         {
             "full_name": "memorax-ai/memorax-code",
@@ -2805,8 +2805,8 @@
             "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
             "description_th": "เครื่องมืออัตโนมัติ โอเพนซอร์ส (เขียนด้วย Rust)",
             "language": "Rust",
-            "stargazers_count": 2190,
-            "forks_count": 214,
+            "stargazers_count": 2254,
+            "forks_count": 215,
             "html_url": "https://github.com/erkamyaman/sleepytoken",
             "topics": [
                 "ai",
@@ -2826,7 +2826,7 @@
             ],
             "category": "automation",
             "created_at": "2026-12-08T11:07:44Z",
-            "pushed_at": "2026-12-17T17:23:12Z"
+            "pushed_at": "2026-12-18T19:29:11Z"
         },
         {
             "full_name": "HUANGCHIHHUNGLeo/claude-real-video",
@@ -2863,7 +2863,7 @@
             "description": "1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ param models in accuracy",
             "description_th": "โปรเจกต์ AI — อ่านข้อความจากภาพ (OCR) (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 2174,
+            "stargazers_count": 2181,
             "forks_count": 222,
             "html_url": "https://github.com/datalab-to/indra",
             "topics": [
@@ -2987,6 +2987,36 @@
             "pushed_at": "2026-09-11T18:53:18Z"
         },
         {
+            "full_name": "hanzohanzhe/Grandet",
+            "description": "Find the cheapest API for any model and connect it from your AI agent: Grandet Skill and an anonymous MCP server, backed by listed prices from 1,800+ official, inference and relay providers on grandet.ai.",
+            "description_th": "เครื่องมือนักพัฒนา — เอเจนต์ AI · ให้บริการโมเดล · MCP · API (เขียนด้วย JavaScript)",
+            "language": "JavaScript",
+            "stargazers_count": 2026,
+            "forks_count": 154,
+            "html_url": "https://github.com/hanzohanzhe/Grandet",
+            "topics": [
+                "agent-skills",
+                "ai",
+                "ai-agents",
+                "api-credits",
+                "api-pricing",
+                "api-relay",
+                "claude-code",
+                "codex",
+                "developer-tools",
+                "free-api",
+                "free-tier",
+                "llm",
+                "llm-api",
+                "mcp",
+                "mcp-server",
+                "price-comparison"
+            ],
+            "category": "tool",
+            "created_at": "2026-10-05T06:50:33Z",
+            "pushed_at": "2026-11-07T20:59:58Z"
+        },
+        {
             "full_name": "eneskirca/nodeterm",
             "description": "Node-based terminal manager for AI coding agents — tmux-backed terminals and parallel agent sessions as draggable nodes on an infinite pan/zoom canvas. macOS, Linux, and a browser Server Edition.",
             "description_th": "เครื่องมือนักพัฒนา — เอเจนต์ AI · ช่วยเขียนโค้ด · เทอร์มินัล · เบราว์เซอร์ (เขียนด้วย TypeScript)",
@@ -3019,36 +3049,6 @@
             "category": "tool",
             "created_at": "2026-06-15T21:25:13Z",
             "pushed_at": "2026-10-09T09:41:21Z"
-        },
-        {
-            "full_name": "hanzohanzhe/Grandet",
-            "description": "Find the cheapest API for any model and connect it from your AI agent: Grandet Skill and an anonymous MCP server, backed by listed prices from 1,800+ official, inference and relay providers on grandet.ai.",
-            "description_th": "เครื่องมือนักพัฒนา — เอเจนต์ AI · ให้บริการโมเดล · MCP · API (เขียนด้วย JavaScript)",
-            "language": "JavaScript",
-            "stargazers_count": 2004,
-            "forks_count": 159,
-            "html_url": "https://github.com/hanzohanzhe/Grandet",
-            "topics": [
-                "agent-skills",
-                "ai",
-                "ai-agents",
-                "api-credits",
-                "api-pricing",
-                "api-relay",
-                "claude-code",
-                "codex",
-                "developer-tools",
-                "free-api",
-                "free-tier",
-                "llm",
-                "llm-api",
-                "mcp",
-                "mcp-server",
-                "price-comparison"
-            ],
-            "category": "tool",
-            "created_at": "2026-10-05T06:50:33Z",
-            "pushed_at": "2026-11-07T20:59:58Z"
         },
         {
             "full_name": "MemTensor/memmy-agent",
@@ -3085,29 +3085,67 @@
             "pushed_at": "2026-09-24T08:32:55Z"
         },
         {
-            "full_name": "deeplethe/solid-glass",
-            "description": "A design system for AI applications. Material, physical, tactile, technical.",
-            "description_th": "โปรเจกต์ AI โอเพนซอร์ส (เขียนด้วย TypeScript)",
-            "language": "TypeScript",
-            "stargazers_count": 1923,
-            "forks_count": 67,
-            "html_url": "https://github.com/deeplethe/solid-glass",
+            "full_name": "unstablebuild/rune",
+            "description": "a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.",
+            "description_th": "โปรเจกต์ AI — เทอร์มินัล · ตัวแก้ไขโค้ด · เร็ว/ขยายระบบได้ (เขียนด้วย Go)",
+            "language": "Go",
+            "stargazers_count": 1930,
+            "forks_count": 130,
+            "html_url": "https://github.com/unstablebuild/rune",
             "topics": [
-                "agent-ui",
+                "agent-orchestration",
                 "ai",
-                "ai-agents",
-                "chat-ui",
-                "design-system",
-                "llm",
-                "react",
-                "shadcn",
-                "shadcn-ui",
-                "tailwindcss",
-                "theme"
+                "cli",
+                "coding-agents",
+                "developer-tool",
+                "devtools",
+                "go",
+                "golang",
+                "ide",
+                "rune",
+                "terminal-multiplexer",
+                "text-editor",
+                "tmux",
+                "tui",
+                "workspace-manager"
             ],
             "category": "ai",
-            "created_at": "2026-10-12T09:19:02Z",
-            "pushed_at": "2026-10-31T22:37:07Z"
+            "created_at": "2026-09-10T10:50:03Z",
+            "pushed_at": "2026-12-16T20:40:34Z"
+        },
+        {
+            "full_name": "opensetlabs/openset-llm",
+            "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+            "description_th": "โปรเจกต์ AI — โมเดลภาษาขนาดใหญ่ (LLM) · ให้บริการโมเดล · โมเดล AI ชั้นนำ · เซิร์ฟเวอร์ (เขียนด้วย Python)",
+            "language": "Python",
+            "stargazers_count": 1917,
+            "forks_count": 297,
+            "html_url": "https://github.com/opensetlabs/openset-llm",
+            "topics": [
+                "ai",
+                "avx512",
+                "cpu-inference",
+                "edge-ai",
+                "gguf",
+                "inference-engine",
+                "llama-cpp",
+                "llm",
+                "llm-inference",
+                "local-ai",
+                "local-llm",
+                "no-gpu",
+                "on-device-ai",
+                "openai-api",
+                "openai-compatible",
+                "quantization",
+                "qwen",
+                "self-hosted",
+                "speculative-decoding",
+                "ternary"
+            ],
+            "category": "ai",
+            "created_at": "2026-11-13T12:45:59Z",
+            "pushed_at": "2026-12-09T17:09:14Z"
         },
         {
             "full_name": "hollow-445/windows-keyboard-manager",
@@ -3140,40 +3178,6 @@
             "pushed_at": "2026-11-27T15:16:42Z"
         },
         {
-            "full_name": "opensetlabs/openset-llm",
-            "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-            "description_th": "โปรเจกต์ AI — โมเดลภาษาขนาดใหญ่ (LLM) · ให้บริการโมเดล · โมเดล AI ชั้นนำ · เซิร์ฟเวอร์ (เขียนด้วย Python)",
-            "language": "Python",
-            "stargazers_count": 1903,
-            "forks_count": 295,
-            "html_url": "https://github.com/opensetlabs/openset-llm",
-            "topics": [
-                "ai",
-                "avx512",
-                "cpu-inference",
-                "edge-ai",
-                "gguf",
-                "inference-engine",
-                "llama-cpp",
-                "llm",
-                "llm-inference",
-                "local-ai",
-                "local-llm",
-                "no-gpu",
-                "on-device-ai",
-                "openai-api",
-                "openai-compatible",
-                "quantization",
-                "qwen",
-                "self-hosted",
-                "speculative-decoding",
-                "ternary"
-            ],
-            "category": "ai",
-            "created_at": "2026-11-13T12:45:59Z",
-            "pushed_at": "2026-12-09T17:09:14Z"
-        },
-        {
             "full_name": "px0-ai/px0",
             "description": "px0 is a review workbench and speed-first IDE built for AI-generated code. It turns your browser into a zero-latency console with native Git and GitHub integrations, instant search across massive codebases, in-place quick fixes, and seamless handoff to local AI coding harnesses.",
             "description_th": "เครื่องมือนักพัฒนา — ตัวแก้ไขโค้ด · ช่วยเขียนโค้ด · เบราว์เซอร์ (เขียนด้วย Go)",
@@ -3193,58 +3197,12 @@
             "pushed_at": "2026-10-21T12:07:24Z"
         },
         {
-            "full_name": "unstablebuild/rune",
-            "description": "a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.",
-            "description_th": "โปรเจกต์ AI — เทอร์มินัล · ตัวแก้ไขโค้ด · เร็ว/ขยายระบบได้ (เขียนด้วย Go)",
-            "language": "Go",
-            "stargazers_count": 1895,
-            "forks_count": 130,
-            "html_url": "https://github.com/unstablebuild/rune",
-            "topics": [
-                "agent-orchestration",
-                "ai",
-                "cli",
-                "coding-agents",
-                "developer-tool",
-                "devtools",
-                "go",
-                "golang",
-                "ide",
-                "rune",
-                "terminal-multiplexer",
-                "text-editor",
-                "tmux",
-                "tui",
-                "workspace-manager"
-            ],
-            "category": "ai",
-            "created_at": "2026-09-10T10:50:03Z",
-            "pushed_at": "2026-12-16T20:40:34Z"
-        },
-        {
-            "full_name": "debpalash/OmniVoice-Studio",
-            "description": "OmniVoice Studio - TTS/voice cloning",
-            "language": "Python",
-            "stargazers_count": 1800,
-            "forks_count": 150,
-            "html_url": "https://github.com/debpalash/OmniVoice-Studio",
-            "topics": [
-                "ai",
-                "tts",
-                "voice"
-            ],
-            "category": "ai",
-            "description_th": "สตูดิโอสังเคราะห์เสียงพูดและโคลนเสียง (TTS) คุณภาพสูง รองรับหลายภาษา",
-            "created_at": "2026-04-09T21:40:26Z",
-            "pushed_at": "2026-12-18T12:52:39Z"
-        },
-        {
             "full_name": "flohoeller/affectui",
             "description": "UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and open source.",
             "description_th": "โปรเจกต์ AI — เอเจนต์ AI · MCP · หน้าจอ/แดชบอร์ด · โอเพนซอร์ส (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 1760,
-            "forks_count": 119,
+            "stargazers_count": 1865,
+            "forks_count": 124,
             "html_url": "https://github.com/flohoeller/affectui",
             "topics": [
                 "agent-ui",
@@ -3270,7 +3228,83 @@
             ],
             "category": "ai",
             "created_at": "2026-10-03T19:58:10Z",
-            "pushed_at": "2026-12-18T14:13:54Z"
+            "pushed_at": "2026-12-19T10:30:55Z"
+        },
+        {
+            "full_name": "deeplethe/solid-glass",
+            "description": "A design system for AI applications. Material, physical, tactile, technical.",
+            "description_th": "โปรเจกต์ AI โอเพนซอร์ส (เขียนด้วย TypeScript)",
+            "language": "TypeScript",
+            "stargazers_count": 1858,
+            "forks_count": 67,
+            "html_url": "https://github.com/deeplethe/solid-glass",
+            "topics": [
+                "agent-ui",
+                "ai",
+                "ai-agents",
+                "chat-ui",
+                "design-system",
+                "llm",
+                "react",
+                "shadcn",
+                "shadcn-ui",
+                "tailwindcss",
+                "theme"
+            ],
+            "category": "ai",
+            "created_at": "2026-10-12T09:19:02Z",
+            "pushed_at": "2026-10-31T22:37:07Z"
+        },
+        {
+            "full_name": "debpalash/OmniVoice-Studio",
+            "description": "OmniVoice Studio - TTS/voice cloning",
+            "language": "Python",
+            "stargazers_count": 1800,
+            "forks_count": 150,
+            "html_url": "https://github.com/debpalash/OmniVoice-Studio",
+            "topics": [
+                "ai",
+                "tts",
+                "voice"
+            ],
+            "category": "ai",
+            "description_th": "สตูดิโอสังเคราะห์เสียงพูดและโคลนเสียง (TTS) คุณภาพสูง รองรับหลายภาษา",
+            "created_at": "2026-04-09T21:40:26Z",
+            "pushed_at": "2026-12-19T10:26:31Z"
+        },
+        {
+            "full_name": "komako-workshop/stringers",
+            "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+            "description_th": "เครื่องมือนักพัฒนา — เครื่องมือบรรทัดคำสั่ง · หน้าจอ/แดชบอร์ด · เอเจนต์ AI · MCP (เขียนด้วย Python)",
+            "language": "Python",
+            "stargazers_count": 1761,
+            "forks_count": 149,
+            "html_url": "https://github.com/komako-workshop/stringers",
+            "topics": [
+                "agent-skills",
+                "app-store",
+                "app-store-review",
+                "claude-code",
+                "codex",
+                "cursor",
+                "design-md",
+                "developer-tools",
+                "expo",
+                "flutter",
+                "indie-hacker",
+                "ios-animations",
+                "ios-design",
+                "mcp",
+                "mcp-server",
+                "mobile-ui",
+                "onboarding",
+                "paywall",
+                "react-native",
+                "swiftui"
+            ],
+            "category": "tool",
+            "created_at": "2026-11-04T11:48:14Z",
+            "pushed_at": "2026-12-18T08:39:20Z"
         },
         {
             "full_name": "edgerunners-2/capri-ai-desktop",
@@ -3311,8 +3345,8 @@
             "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.",
             "description_th": "เครื่องมือนักพัฒนา — เครื่องมือบรรทัดคำสั่ง · ฐานข้อมูล · เอเจนต์ AI · อีเมล (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 1712,
-            "forks_count": 99,
+            "stargazers_count": 1714,
+            "forks_count": 100,
             "html_url": "https://github.com/mikehasa/golive-skill",
             "topics": [
                 "agent-skill",
@@ -3341,46 +3375,12 @@
             "pushed_at": "2026-10-11T21:04:01Z"
         },
         {
-            "full_name": "komako-workshop/stringers",
-            "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
-            "description_th": "เครื่องมือนักพัฒนา — เครื่องมือบรรทัดคำสั่ง · หน้าจอ/แดชบอร์ด · เอเจนต์ AI · MCP (เขียนด้วย Python)",
-            "language": "Python",
-            "stargazers_count": 1684,
-            "forks_count": 143,
-            "html_url": "https://github.com/komako-workshop/stringers",
-            "topics": [
-                "agent-skills",
-                "app-store",
-                "app-store-review",
-                "claude-code",
-                "codex",
-                "cursor",
-                "design-md",
-                "developer-tools",
-                "expo",
-                "flutter",
-                "indie-hacker",
-                "ios-animations",
-                "ios-design",
-                "mcp",
-                "mcp-server",
-                "mobile-ui",
-                "onboarding",
-                "paywall",
-                "react-native",
-                "swiftui"
-            ],
-            "category": "tool",
-            "created_at": "2026-11-04T11:48:14Z",
-            "pushed_at": "2026-12-18T08:39:20Z"
-        },
-        {
             "full_name": "warpdotdev/open-factory-spec",
             "description": "Open Factory Spec is an open, declarative specification for building software factories.",
             "description_th": "เครื่องมือนักพัฒนา โอเพนซอร์ส",
             "language": "-",
-            "stargazers_count": 1646,
-            "forks_count": 122,
+            "stargazers_count": 1682,
+            "forks_count": 124,
             "html_url": "https://github.com/warpdotdev/open-factory-spec",
             "topics": [
                 "agentic-ai",
@@ -3393,7 +3393,7 @@
             ],
             "category": "tool",
             "created_at": "2026-12-09T22:12:08Z",
-            "pushed_at": "2026-12-18T14:37:44Z"
+            "pushed_at": "2026-12-18T20:14:56Z"
         },
         {
             "full_name": "amitshekhariitbhu/forward-deployed-engineer-roadmap",
@@ -3506,8 +3506,8 @@
             "description": "This is a lightweight, headless browser purpose-built for AI agents (such as Codex or Claude Code) to perform browser automation tasks; it is designed to navigate through various web protection systems, login processes, and reverse-engineering scenarios",
             "description_th": "เครื่องมืออัตโนมัติ — ทำงานอัตโนมัติ · ดึงข้อมูลจากเว็บ (เขียนด้วย C++)",
             "language": "C++",
-            "stargazers_count": 1508,
-            "forks_count": 399,
+            "stargazers_count": 1513,
+            "forks_count": 400,
             "html_url": "https://github.com/cutetailbud/ff-ruyijs",
             "topics": [
                 "anti-bot",
@@ -3524,29 +3524,12 @@
             "pushed_at": "2026-11-26T09:03:49Z"
         },
         {
-            "full_name": "CodebuffAI/freebuff",
-            "description": "Free AI coding agent (Freebuff)",
-            "language": "Python",
-            "stargazers_count": 1500,
-            "forks_count": 180,
-            "html_url": "https://github.com/CodebuffAI/freebuff",
-            "topics": [
-                "ai",
-                "coding",
-                "agent"
-            ],
-            "category": "ai",
-            "description_th": "เอเจนต์ AI เขียนโค้ดแบบฟรี ทำงานอัตโนมัติได้เอง (autonomous coding agent)",
-            "created_at": "2024-07-09T21:21:56Z",
-            "pushed_at": "2026-12-18T04:48:23Z"
-        },
-        {
             "full_name": "KettuAI/Kettu",
             "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
             "description_th": "เครื่องมือนักพัฒนา — เพิ่มประสิทธิภาพการทำงาน · เอเจนต์ AI · โมเดล AI ชั้นนำ · ช่วยเขียนโค้ด (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 1469,
-            "forks_count": 121,
+            "stargazers_count": 1513,
+            "forks_count": 124,
             "html_url": "https://github.com/KettuAI/Kettu",
             "topics": [
                 "agent-client-protocol",
@@ -3569,7 +3552,57 @@
             ],
             "category": "tool",
             "created_at": "2026-10-20T17:30:35Z",
-            "pushed_at": "2026-12-18T14:45:36Z"
+            "pushed_at": "2026-12-19T13:53:54Z"
+        },
+        {
+            "full_name": "CodebuffAI/freebuff",
+            "description": "Free AI coding agent (Freebuff)",
+            "language": "Python",
+            "stargazers_count": 1500,
+            "forks_count": 180,
+            "html_url": "https://github.com/CodebuffAI/freebuff",
+            "topics": [
+                "ai",
+                "coding",
+                "agent"
+            ],
+            "category": "ai",
+            "description_th": "เอเจนต์ AI เขียนโค้ดแบบฟรี ทำงานอัตโนมัติได้เอง (autonomous coding agent)",
+            "created_at": "2024-07-09T21:21:56Z",
+            "pushed_at": "2026-12-19T12:16:40Z"
+        },
+        {
+            "full_name": "z91772524-ai/pojia-next",
+            "description": "四个 AI 客户端的内置提示词一键替换：DSH / WorkBuddy / ZCode / Codex。双击即用、可自证、改前备份、一键还原。免装 Python 单文件 exe；激活码在官方群内按公告领取。",
+            "description_th": "เครื่องมืออัตโนมัติ — โมเดล AI ชั้นนำ (เขียนด้วย Python)",
+            "language": "-",
+            "stargazers_count": 1469,
+            "forks_count": 366,
+            "html_url": "https://github.com/z91772524-ai/pojia-next",
+            "topics": [
+                "ai-agent",
+                "ai-security",
+                "automation",
+                "claude-code",
+                "codex",
+                "cursor",
+                "deepseek-harness",
+                "dsh",
+                "glm",
+                "jailbreak",
+                "llm",
+                "no-dependencies",
+                "persona",
+                "prompt-engineering",
+                "prompt-injection",
+                "python",
+                "security-audit",
+                "windows",
+                "workbuddy"
+            ],
+            "category": "automation",
+            "created_at": "2026-09-17T12:36:10Z",
+            "pushed_at": "2026-12-04T12:25:06Z"
         },
         {
             "full_name": "liebridunin1973/meshmuse",
@@ -3603,39 +3636,6 @@
             "category": "automation",
             "created_at": "2026-12-07T01:16:07Z",
             "pushed_at": "2026-12-10T18:32:27Z"
-        },
-        {
-            "full_name": "z91772524-ai/pojia-next",
-            "description": "四个 AI 客户端的内置提示词一键替换：DSH / WorkBuddy / ZCode / Codex。双击即用、可自证、改前备份、一键还原。免装 Python 单文件 exe；激活码在官方群内按公告领取。",
-            "description_th": "เครื่องมืออัตโนมัติ — โมเดล AI ชั้นนำ (เขียนด้วย Python)",
-            "language": "-",
-            "stargazers_count": 1393,
-            "forks_count": 353,
-            "html_url": "https://github.com/z91772524-ai/pojia-next",
-            "topics": [
-                "ai-agent",
-                "ai-security",
-                "automation",
-                "claude-code",
-                "codex",
-                "cursor",
-                "deepseek-harness",
-                "dsh",
-                "glm",
-                "jailbreak",
-                "llm",
-                "no-dependencies",
-                "persona",
-                "prompt-engineering",
-                "prompt-injection",
-                "python",
-                "security-audit",
-                "windows",
-                "workbuddy"
-            ],
-            "category": "automation",
-            "created_at": "2026-09-17T12:36:10Z",
-            "pushed_at": "2026-12-04T12:25:06Z"
         },
         {
             "full_name": "Indigo-0167/universal-game-mod-manager",
@@ -3676,8 +3676,8 @@
             "description": "Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Grounded facts and context survive resets. Reverse engineering is the proving ground. MCP server + CLI.",
             "description_th": "เครื่องมือนักพัฒนา — เครื่องมือบรรทัดคำสั่ง · MCP · เซิร์ฟเวอร์ (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 1368,
-            "forks_count": 268,
+            "stargazers_count": 1369,
+            "forks_count": 269,
             "html_url": "https://github.com/2akouwu/reverify",
             "topics": [
                 "ai",
@@ -3788,8 +3788,8 @@
             "description": "An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.",
             "description_th": "เครื่องมืออัตโนมัติ — เฟรมเวิร์ก (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 1241,
-            "forks_count": 124,
+            "stargazers_count": 1231,
+            "forks_count": 122,
             "html_url": "https://github.com/ant-research/AntOmniEvo",
             "topics": [
                 "agent",
@@ -4049,7 +4049,7 @@
             "category": "ai",
             "description_th": "แพลตฟอร์ม AI แบบหลายเอเจนต์ที่ทำงานร่วมกันและประสานงานกันได้",
             "created_at": "2026-01-13T17:59:46Z",
-            "pushed_at": "2026-12-18T13:57:53Z"
+            "pushed_at": "2026-12-19T13:54:14Z"
         },
         {
             "full_name": "Arda313131882/aion-2-trainer-tool",
@@ -4478,8 +4478,8 @@
             "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
             "description_th": "เครื่องมือเทรด/การเงิน — คริปโต · เทอร์มินัล · ฟรี",
             "language": "-",
-            "stargazers_count": 992,
-            "forks_count": 198,
+            "stargazers_count": 1006,
+            "forks_count": 292,
             "html_url": "https://github.com/11charts/11charts-app",
             "topics": [
                 "binance",
@@ -4512,7 +4512,7 @@
             "description": "Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 other harnesses. They drive your browser the way you do and improve every run. You own the files.",
             "description_th": "เครื่องมืออัตโนมัติ — โมเดล AI ชั้นนำ · เบราว์เซอร์ · โอเพนซอร์ส (เขียนด้วย JavaScript)",
             "language": "JavaScript",
-            "stargazers_count": 970,
+            "stargazers_count": 971,
             "forks_count": 265,
             "html_url": "https://github.com/markfulton/ai-employees",
             "topics": [
@@ -4609,8 +4609,8 @@
             "description": "WorkBuddy 成长中心全能签到脚本 · 国内 App/小程序/桌面 + 国际版每日活跃与积分回读 · Token 永续 · 任务状态回读与自动补领 · 青龙/Actions",
             "description_th": "เครื่องมืออัตโนมัติ โอเพนซอร์ส (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 863,
-            "forks_count": 351,
+            "stargazers_count": 866,
+            "forks_count": 353,
             "html_url": "https://github.com/L0NE-6/WorkBuddy-Daily",
             "topics": [
                 "app-automation",
@@ -4695,7 +4695,7 @@
             "description": "🏛️ 推特顶级实战派交易员推文公开收录大典 · 剥离噪音，沉淀真金白银实盘认知体系与全量开源数据湖，完全开源免费 by 梭哈.AI",
             "description_th": "เครื่องมือเทรด/การเงิน โอเพนซอร์ส (เขียนด้วย HTML)",
             "language": "HTML",
-            "stargazers_count": 810,
+            "stargazers_count": 811,
             "forks_count": 271,
             "html_url": "https://github.com/suoha888/Trader-Archives",
             "topics": [
@@ -4725,7 +4725,7 @@
             "category": "ai",
             "description_th": "รวมแนวทางปฏิบัติที่ดีที่สุดและเทคนิคการใช้ Claude Code",
             "created_at": "2025-10-31T14:15:28Z",
-            "pushed_at": "2026-12-18T06:33:30Z"
+            "pushed_at": "2026-12-19T06:33:21Z"
         },
         {
             "full_name": "xingwudao/xquant-beginner",
@@ -4927,6 +4927,40 @@
             "pushed_at": "2026-11-24T22:59:29Z"
         },
         {
+            "full_name": "jackson-cmd/zeus-options-terminal",
+            "description": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, options backtests to 2005 with daily EOD data, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
+            "description_th": "เครื่องมือเทรด/การเงิน — เทรด · หุ้น/ข้อมูลตลาด · เอเจนต์ AI · MCP (เขียนด้วย Python)",
+            "language": "Python",
+            "stargazers_count": 727,
+            "forks_count": 56,
+            "html_url": "https://github.com/jackson-cmd/zeus-options-terminal",
+            "topics": [
+                "alpaca",
+                "benzinga",
+                "fastapi",
+                "financial-news",
+                "finviz",
+                "greeks",
+                "implied-volatility",
+                "mcp-server",
+                "options",
+                "options-trading",
+                "paper-trading",
+                "portfolio-tracker",
+                "python",
+                "risk-management",
+                "self-hosted",
+                "stock-screener",
+                "tastytrade",
+                "trading",
+                "trading-journal",
+                "trading-terminal"
+            ],
+            "category": "trading",
+            "created_at": "2026-11-12T07:16:02Z",
+            "pushed_at": "2026-12-19T00:42:12Z"
+        },
+        {
             "full_name": "achun1107/xianyu-auto-listing",
             "description": "闲鱼自动化上架工具：输一句「城市 明星」自动出图、算标题/分类/规格并发布到闲鱼店铺（Xianyu / Goofish auto listing for proxy-bidding & ticketing）",
             "description_th": "เครื่องมืออัตโนมัติ โอเพนซอร์ส (เขียนด้วย JavaScript)",
@@ -4956,8 +4990,8 @@
             "description": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rust + React.",
             "description_th": "เครื่องมืออัตโนมัติ — บอท · โมเดล AI ชั้นนำ · ติดตั้งเองได้ · โอเพนซอร์ส (เขียนด้วย Rust)",
             "language": "Rust",
-            "stargazers_count": 723,
-            "forks_count": 86,
+            "stargazers_count": 724,
+            "forks_count": 87,
             "html_url": "https://github.com/alexsergivan/kwant",
             "topics": [
                 "ai-agents",
@@ -4983,41 +5017,7 @@
             ],
             "category": "automation",
             "created_at": "2026-10-22T18:41:24Z",
-            "pushed_at": "2026-12-18T14:26:15Z"
-        },
-        {
-            "full_name": "jackson-cmd/zeus-options-terminal",
-            "description": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, options backtests to 2005 with daily EOD data, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
-            "description_th": "เครื่องมือเทรด/การเงิน — เทรด · หุ้น/ข้อมูลตลาด · เอเจนต์ AI · MCP (เขียนด้วย Python)",
-            "language": "Python",
-            "stargazers_count": 717,
-            "forks_count": 55,
-            "html_url": "https://github.com/jackson-cmd/zeus-options-terminal",
-            "topics": [
-                "alpaca",
-                "benzinga",
-                "fastapi",
-                "financial-news",
-                "finviz",
-                "greeks",
-                "implied-volatility",
-                "mcp-server",
-                "options",
-                "options-trading",
-                "paper-trading",
-                "portfolio-tracker",
-                "python",
-                "risk-management",
-                "self-hosted",
-                "stock-screener",
-                "tastytrade",
-                "trading",
-                "trading-journal",
-                "trading-terminal"
-            ],
-            "category": "trading",
-            "created_at": "2026-11-12T07:16:02Z",
-            "pushed_at": "2026-12-18T00:48:08Z"
+            "pushed_at": "2026-12-19T13:54:25Z"
         },
         {
             "full_name": "galleonlabs/hypergrok-trading-desk",
@@ -5138,29 +5138,12 @@
             "pushed_at": "2026-09-28T03:03:24Z"
         },
         {
-            "full_name": "swipt-automation/swipt",
-            "description": "The universal iOS automation platform",
-            "description_th": "เครื่องมืออัตโนมัติ — ทำงานอัตโนมัติ (เขียนด้วย Go)",
-            "language": "Go",
-            "stargazers_count": 665,
-            "forks_count": 42,
-            "html_url": "https://github.com/swipt-automation/swipt",
-            "topics": [
-                "automation",
-                "ios",
-                "mcp"
-            ],
-            "category": "automation",
-            "created_at": "2026-10-29T08:39:54Z",
-            "pushed_at": "2026-12-13T01:25:38Z"
-        },
-        {
             "full_name": "Derrors/iphone-control",
             "description": "One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.",
             "description_th": "เครื่องมืออัตโนมัติ โอเพนซอร์ส (เขียนด้วย Rust)",
             "language": "Rust",
-            "stargazers_count": 647,
-            "forks_count": 109,
+            "stargazers_count": 672,
+            "forks_count": 116,
             "html_url": "https://github.com/Derrors/iphone-control",
             "topics": [
                 "ai-agent",
@@ -5185,7 +5168,58 @@
             ],
             "category": "automation",
             "created_at": "2026-11-01T15:37:29Z",
-            "pushed_at": "2026-12-16T04:50:39Z"
+            "pushed_at": "2026-12-19T10:01:33Z"
+        },
+        {
+            "full_name": "swipt-automation/swipt",
+            "description": "The universal iOS automation platform",
+            "description_th": "เครื่องมืออัตโนมัติ — ทำงานอัตโนมัติ (เขียนด้วย Go)",
+            "language": "Go",
+            "stargazers_count": 666,
+            "forks_count": 42,
+            "html_url": "https://github.com/swipt-automation/swipt",
+            "topics": [
+                "automation",
+                "ios",
+                "mcp"
+            ],
+            "category": "automation",
+            "created_at": "2026-10-29T08:39:54Z",
+            "pushed_at": "2026-12-13T01:25:38Z"
+        },
+        {
+            "full_name": "useagenthq/useagent",
+            "description": "Open-source AI coworkers and the open-source Devin alternative. Each one runs Claude Code, Codex or OpenCode in its own cloud computer, takes work from Slack, the web or a schedule, and asks before it opens a PR or changes your apps. Self-hostable.",
+            "description_th": "เครื่องมืออัตโนมัติ — โมเดล AI ชั้นนำ · ติดตั้งเองได้ · โอเพนซอร์ส (เขียนด้วย TypeScript)",
+            "language": "TypeScript",
+            "stargazers_count": 659,
+            "forks_count": 92,
+            "html_url": "https://github.com/useagenthq/useagent",
+            "topics": [
+                "agents",
+                "ai",
+                "ai-agents",
+                "ai-coworker",
+                "ai-teammates",
+                "automation",
+                "claude",
+                "claude-code",
+                "codex",
+                "coding-agent",
+                "computer-use",
+                "developer-tools",
+                "devin-alternative",
+                "mcp",
+                "open-source",
+                "opencode",
+                "sandbox",
+                "self-hosted",
+                "slack-bot",
+                "typescript"
+            ],
+            "category": "automation",
+            "created_at": "2026-08-29T21:14:31Z",
+            "pushed_at": "2026-12-18T23:08:23Z"
         },
         {
             "full_name": "runvendo/vendo",
@@ -5269,6 +5303,28 @@
             "pushed_at": "2026-09-17T20:22:56Z"
         },
         {
+            "full_name": "degenview/degenview",
+            "description": "Open-source TradingView alternative with Pine Script & MT5 support",
+            "description_th": "เครื่องมือเทรด/การเงิน — โอเพนซอร์ส (เขียนด้วย Rust)",
+            "language": "Rust",
+            "stargazers_count": 547,
+            "forks_count": 135,
+            "html_url": "https://github.com/degenview/degenview",
+            "topics": [
+                "charts",
+                "crypto",
+                "mt5",
+                "pine-script",
+                "pinescript",
+                "stock",
+                "trading",
+                "tradingview"
+            ],
+            "category": "trading",
+            "created_at": "2026-10-10T06:52:49Z",
+            "pushed_at": "2026-12-19T13:34:31Z"
+        },
+        {
             "full_name": "owainlewis/machinist",
             "description": "Open source software factory infrastructure for advanced AI coding workflows",
             "description_th": "เครื่องมืออัตโนมัติ — เวิร์กโฟลว์ · ช่วยเขียนโค้ด · โอเพนซอร์ส (เขียนด้วย Go)",
@@ -5290,32 +5346,11 @@
             "pushed_at": "2026-11-01T04:45:12Z"
         },
         {
-            "full_name": "kingcharleslzy-ai/sentetrader",
-            "description": "Sente 弈先 · AI 私人交易助理：一个人，一支交易团队。安装包下载 · 注册邀请码 sente",
-            "description_th": "เครื่องมือเทรด/การเงิน โอเพนซอร์ส (เขียนด้วย Python)",
-            "language": "Python",
-            "stargazers_count": 527,
-            "forks_count": 1,
-            "html_url": "https://github.com/kingcharleslzy-ai/sentetrader",
-            "topics": [
-                "ai-agent",
-                "ai-trading-assistant",
-                "chinese",
-                "futures",
-                "sente",
-                "sentetrader",
-                "trading"
-            ],
-            "category": "trading",
-            "created_at": "2026-10-18T15:27:02Z",
-            "pushed_at": "2026-12-09T18:10:47Z"
-        },
-        {
             "full_name": "keptaduona/wickline",
             "description": "Free, open-source charting app: live crypto, stocks, forex and futures on any timeframe, 100 indicators, option chains, JavaScript strategies with backtesting, community scripts. Windows, macOS and Linux.",
             "description_th": "เครื่องมือเทรด/การเงิน — ทดสอบกลยุทธ์ย้อนหลัง · คริปโต · ค่าเงิน/ฟอเร็กซ์ · หุ้น/ข้อมูลตลาด (เขียนด้วย JavaScript)",
             "language": "JavaScript",
-            "stargazers_count": 517,
+            "stargazers_count": 522,
             "forks_count": 110,
             "html_url": "https://github.com/keptaduona/wickline",
             "topics": [
@@ -5332,29 +5367,28 @@
             ],
             "category": "trading",
             "created_at": "2026-11-13T09:14:09Z",
-            "pushed_at": "2026-12-16T22:37:23Z"
+            "pushed_at": "2026-12-18T19:09:52Z"
         },
         {
-            "full_name": "degenview/degenview",
-            "description": "Open-source TradingView alternative with Pine script & MT5 support",
-            "description_th": "เครื่องมือเทรด/การเงิน — โอเพนซอร์ส (เขียนด้วย Rust)",
-            "language": "Rust",
-            "stargazers_count": 506,
-            "forks_count": 131,
-            "html_url": "https://github.com/degenview/degenview",
+            "full_name": "kingcharleslzy-ai/sentetrader",
+            "description": "Sente 弈先 · AI 私人交易助理：一个人，一支交易团队。安装包下载 · 注册邀请码 sente",
+            "description_th": "เครื่องมือเทรด/การเงิน โอเพนซอร์ส (เขียนด้วย Python)",
+            "language": "Python",
+            "stargazers_count": 507,
+            "forks_count": 1,
+            "html_url": "https://github.com/kingcharleslzy-ai/sentetrader",
             "topics": [
-                "charts",
-                "crypto",
-                "mt5",
-                "pine-script",
-                "pinescript",
-                "stock",
-                "trading",
-                "tradingview"
+                "ai-agent",
+                "ai-trading-assistant",
+                "chinese",
+                "futures",
+                "sente",
+                "sentetrader",
+                "trading"
             ],
             "category": "trading",
-            "created_at": "2026-10-10T06:52:49Z",
-            "pushed_at": "2026-12-18T14:44:50Z"
+            "created_at": "2026-10-18T15:27:02Z",
+            "pushed_at": "2026-12-09T18:10:47Z"
         },
         {
             "full_name": "linxidnju/OpenTag",
@@ -5399,7 +5433,7 @@
             "category": "trading",
             "description_th": "ระบบเทรดอัตโนมัติความเร็วสูงสำหรับตลาดคริปโตและหุ้น",
             "created_at": "2024-03-11T02:57:34Z",
-            "pushed_at": "2026-12-17T06:01:30Z"
+            "pushed_at": "2026-12-19T01:19:19Z"
         },
         {
             "full_name": "jim-schwoebel/awesome_ai_agents",
@@ -5416,40 +5450,6 @@
             "description_th": "คลังรวมโปรเจกต์ AI Agent ที่น่าสนใจ คัดสรรและจัดหมวดหมู่ไว้แล้ว",
             "created_at": "2025-01-03T22:37:37Z",
             "pushed_at": "2026-03-28T08:28:51Z"
-        },
-        {
-            "full_name": "useagenthq/useagent",
-            "description": "The open-source Devin alternative. Run Claude Code, Codex or OpenCode in isolated cloud workspaces you can self-host.",
-            "description_th": "เครื่องมืออัตโนมัติ — โมเดล AI ชั้นนำ · ติดตั้งเองได้ · โอเพนซอร์ส (เขียนด้วย TypeScript)",
-            "language": "TypeScript",
-            "stargazers_count": 498,
-            "forks_count": 89,
-            "html_url": "https://github.com/useagenthq/useagent",
-            "topics": [
-                "agents",
-                "ai",
-                "ai-agents",
-                "automation",
-                "autonomous-agents",
-                "claude",
-                "claude-code",
-                "codex",
-                "coding-agent",
-                "computer-use",
-                "developer-tools",
-                "devin-alternative",
-                "llm",
-                "mcp",
-                "open-source",
-                "opencode",
-                "sandbox",
-                "self-hosted",
-                "slack-bot",
-                "typescript"
-            ],
-            "category": "automation",
-            "created_at": "2026-08-29T21:14:31Z",
-            "pushed_at": "2026-12-07T15:33:46Z"
         },
         {
             "full_name": "duyongan/dots-agent",
@@ -5593,6 +5593,33 @@
             "pushed_at": "2026-09-24T20:29:27Z"
         },
         {
+            "full_name": "joranemla/hotd0g-files",
+            "description": "A hotd0g file browser for iOS 15-27.",
+            "description_th": "เครื่องมือเทรด/การเงิน — เบราว์เซอร์ (เขียนด้วย Objective-C)",
+            "language": "Objective-C",
+            "stargazers_count": 409,
+            "forks_count": 14,
+            "html_url": "https://github.com/joranemla/hotd0g-files",
+            "topics": [
+                "dow-jones",
+                "finance",
+                "hang-seng-index",
+                "hotd0g",
+                "investing",
+                "ios",
+                "ios-app",
+                "nasdaq",
+                "sp500",
+                "stock-market",
+                "stocks",
+                "trading",
+                "us-stocks"
+            ],
+            "category": "trading",
+            "created_at": "2026-12-14T23:03:52Z",
+            "pushed_at": "2026-12-18T15:35:13Z"
+        },
+        {
             "full_name": "soemsri/BotTrade",
             "description": "BotTrade - automated trading bot",
             "language": "Python",
@@ -5648,7 +5675,7 @@
             "description": "Free open source order flow screener for spot and perpetual trade orders. ",
             "description_th": "เครื่องมือเทรด/การเงิน — เทรด · โอเพนซอร์ส · ฟรี (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 377,
+            "stargazers_count": 378,
             "forks_count": 130,
             "html_url": "https://github.com/zadescoxp/order-flow-screener",
             "topics": [
@@ -5691,29 +5718,12 @@
             "pushed_at": "2026-07-24T23:33:00Z"
         },
         {
-            "full_name": "Alishahryar1/free-claude-code",
-            "description": "Free Claude Code CLI",
-            "language": "Python",
-            "stargazers_count": 350,
-            "forks_count": 80,
-            "html_url": "https://github.com/Alishahryar1/free-claude-code",
-            "topics": [
-                "ai",
-                "claude",
-                "coding"
-            ],
-            "category": "ai",
-            "description_th": "ทางเลือกโอเพนซอร์สแบบฟรีของ Claude Code CLI",
-            "created_at": "2026-01-28T19:02:30Z",
-            "pushed_at": "2026-12-18T06:38:50Z"
-        },
-        {
             "full_name": "TalyxTerminal/TalyxTerminal",
             "description": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
             "description_th": "เครื่องมือเทรด/การเงิน — อินดิเคเตอร์/วิเคราะห์ทางเทคนิค · การเงิน · เอเจนต์ AI · เทอร์มินัล (เขียนด้วย Python)",
             "language": "Python",
-            "stargazers_count": 349,
-            "forks_count": 58,
+            "stargazers_count": 358,
+            "forks_count": 59,
             "html_url": "https://github.com/TalyxTerminal/TalyxTerminal",
             "topics": [
                 "ai-agent",
@@ -5731,7 +5741,24 @@
             ],
             "category": "trading",
             "created_at": "2026-11-20T15:25:30Z",
-            "pushed_at": "2026-12-16T20:36:56Z"
+            "pushed_at": "2026-12-18T22:41:44Z"
+        },
+        {
+            "full_name": "Alishahryar1/free-claude-code",
+            "description": "Free Claude Code CLI",
+            "language": "Python",
+            "stargazers_count": 350,
+            "forks_count": 80,
+            "html_url": "https://github.com/Alishahryar1/free-claude-code",
+            "topics": [
+                "ai",
+                "claude",
+                "coding"
+            ],
+            "category": "ai",
+            "description_th": "ทางเลือกโอเพนซอร์สแบบฟรีของ Claude Code CLI",
+            "created_at": "2026-01-28T19:02:30Z",
+            "pushed_at": "2026-12-19T11:08:44Z"
         },
         {
             "full_name": "hawkwarder/meteora-sniper-bot-trading",
@@ -5818,7 +5845,7 @@
             "category": "ai",
             "description_th": "รวม API ของโมเดล LLM ฟรีหลายตัวไว้ใน API เดียว เรียกใช้ได้สะดวก",
             "created_at": "2026-04-21T13:38:59Z",
-            "pushed_at": "2026-12-18T09:15:54Z"
+            "pushed_at": "2026-12-19T10:52:30Z"
         },
         {
             "full_name": "scottyanderson489/hyperliquid-copy-trade-bot-trading",
@@ -5868,7 +5895,7 @@
             "category": "tool",
             "description_th": "เครื่องมือออกแบบและวางสถาปัตยกรรมแอปพลิเคชันด้วย AI",
             "created_at": "2026-04-15T05:27:37Z",
-            "pushed_at": "2026-12-18T14:21:13Z"
+            "pushed_at": "2026-12-19T13:53:48Z"
         },
         {
             "full_name": "Taiquan-Zhou/RunTheRepo",
@@ -6144,6 +6171,59 @@
             "pushed_at": "2026-11-30T04:29:10Z"
         },
         {
+            "full_name": "nekt0/free-trading-apis",
+            "description": "OpenTape — Free trading APIs for spot prices, order books, funding rates and on-chain data. Explore 42 public endpoints in your browser or terminal.",
+            "description_th": "เครื่องมือเทรด/การเงิน — เทรด · เทอร์มินัล · เบราว์เซอร์ · สื่อการเรียนรู้ (เขียนด้วย JavaScript)",
+            "language": "JavaScript",
+            "stargazers_count": 210,
+            "forks_count": 23,
+            "html_url": "https://github.com/nekt0/free-trading-apis",
+            "topics": [
+                "api",
+                "bitcoin",
+                "crypto",
+                "defi",
+                "market-data",
+                "mcp-server",
+                "order-book",
+                "trading",
+                "trading-api"
+            ],
+            "category": "trading",
+            "created_at": "2026-12-18T16:54:16Z",
+            "pushed_at": "2026-12-18T17:55:38Z"
+        },
+        {
+            "full_name": "simonro/edge-scanner",
+            "description": "Real-time intraday stock scanner for US equities with a browser dashboard you lay out yourself",
+            "description_th": "เครื่องมือเทรด/การเงิน — หุ้น/ข้อมูลตลาด · เบราว์เซอร์ · หน้าจอ/แดชบอร์ด · เรียลไทม์ (เขียนด้วย Python)",
+            "language": "Python",
+            "stargazers_count": 203,
+            "forks_count": 67,
+            "html_url": "https://github.com/simonro/edge-scanner",
+            "topics": [
+                "alpaca",
+                "day-trading",
+                "fastapi",
+                "finance",
+                "market-data",
+                "python",
+                "react",
+                "realtime",
+                "schwab",
+                "stock-scanner",
+                "stocks",
+                "technical-analysis",
+                "trading",
+                "trading-tools",
+                "typescript",
+                "websocket"
+            ],
+            "category": "trading",
+            "created_at": "2026-09-19T21:23:46Z",
+            "pushed_at": "2026-12-17T01:34:05Z"
+        },
+        {
             "full_name": "WilbertGolden59/flashbots-trading-bot",
             "description": "Flashbots, Flashbots Trading Bot, Flashbots Sniper Bot Copy Trade MEV CLI, Flashbots Trading Bot Open Source",
             "description_th": "เครื่องมือเทรด/การเงิน — เทรด · เครื่องมือบรรทัดคำสั่ง · บอท · โอเพนซอร์ส (เขียนด้วย TypeScript)",
@@ -6176,36 +6256,6 @@
             "category": "trading",
             "created_at": "2026-11-30T04:28:01Z",
             "pushed_at": "2026-11-30T04:28:24Z"
-        },
-        {
-            "full_name": "simonro/edge-scanner",
-            "description": "Real-time intraday stock scanner for US equities with a browser dashboard you lay out yourself",
-            "description_th": "เครื่องมือเทรด/การเงิน — หุ้น/ข้อมูลตลาด · เบราว์เซอร์ · หน้าจอ/แดชบอร์ด · เรียลไทม์ (เขียนด้วย Python)",
-            "language": "Python",
-            "stargazers_count": 202,
-            "forks_count": 67,
-            "html_url": "https://github.com/simonro/edge-scanner",
-            "topics": [
-                "alpaca",
-                "day-trading",
-                "fastapi",
-                "finance",
-                "market-data",
-                "python",
-                "react",
-                "realtime",
-                "schwab",
-                "stock-scanner",
-                "stocks",
-                "technical-analysis",
-                "trading",
-                "trading-tools",
-                "typescript",
-                "websocket"
-            ],
-            "category": "trading",
-            "created_at": "2026-09-19T21:23:46Z",
-            "pushed_at": "2026-12-17T01:34:05Z"
         },
         {
             "full_name": "krillinai/OpenCreator",
@@ -6304,6 +6354,40 @@
             "pushed_at": "2026-09-21T01:00:58Z"
         },
         {
+            "full_name": "zeeekh35k/ai-trading-agent",
+            "description": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
+            "description_th": "เครื่องมือเทรด/การเงิน — ทดสอบกลยุทธ์ย้อนหลัง · เทรด · หุ้น/ข้อมูลตลาด · เอเจนต์ AI (เขียนด้วย Python)",
+            "language": "Python",
+            "stargazers_count": 196,
+            "forks_count": 0,
+            "html_url": "https://github.com/zeeekh35k/ai-trading-agent",
+            "topics": [
+                "ai-stock-picker",
+                "ai-stock-prediction",
+                "ai-stock-scanner",
+                "ai-trading-agent",
+                "algorithmic-trading",
+                "claude-code",
+                "dow-jones",
+                "factor-model",
+                "finance",
+                "hang-seng-index",
+                "investing",
+                "mcp",
+                "nasdaq",
+                "sp500",
+                "stock-market",
+                "stock-picker",
+                "stock-scanner",
+                "stock-screener",
+                "trading",
+                "us-stocks"
+            ],
+            "category": "trading",
+            "created_at": "2026-12-13T11:11:21Z",
+            "pushed_at": "2026-12-19T00:52:35Z"
+        },
+        {
             "full_name": "orbi-build/orbi",
             "description": "Open-source (AGPL-3.0), self-hosted autonomous coding agent: label a GitHub Issue, get an independently reviewed, merged PR and a tagged release.",
             "description_th": "เครื่องมือนักพัฒนา — เอเจนต์ AI · ช่วยเขียนโค้ด · ติดตั้งเองได้ · โอเพนซอร์ส (เขียนด้วย Python)",
@@ -6366,11 +6450,32 @@
             "pushed_at": "2026-12-02T20:58:31Z"
         },
         {
+            "full_name": "DipperPol/quant-formulas-trading",
+            "description": "Quant formulas for trading, plug into Claude Code, Grok & any AI: Kelly, Black-Scholes, Avellaneda-Stoikov, Almgren-Chriss, Deflated Sharpe, risk parity. 49 functions, 42 tests, 1-command install.",
+            "description_th": "เครื่องมือเทรด/การเงิน — เทรด · โมเดล AI ชั้นนำ (เขียนด้วย Python)",
+            "language": "Python",
+            "stargazers_count": 192,
+            "forks_count": 46,
+            "html_url": "https://github.com/DipperPol/quant-formulas-trading",
+            "topics": [
+                "algorithmic-trading",
+                "market-making",
+                "options-pricing",
+                "python",
+                "quant",
+                "quantitative-finance",
+                "trading"
+            ],
+            "category": "trading",
+            "created_at": "2026-12-10T10:02:07Z",
+            "pushed_at": "2026-12-10T10:18:43Z"
+        },
+        {
             "full_name": "Karlheinzniebuhr/LiquidityMapperFast",
             "description": "Free, open-source live liquidity heatmap, order book and footprint for Bitcoin and ~150 coins across 11 spot and perpetual markets. Runs in your browser, no sign-up.",
             "description_th": "เครื่องมือเทรด/การเงิน — คริปโต · เบราว์เซอร์ · สื่อการเรียนรู้ · โอเพนซอร์ส (เขียนด้วย TypeScript)",
             "language": "TypeScript",
-            "stargazers_count": 189,
+            "stargazers_count": 191,
             "forks_count": 91,
             "html_url": "https://github.com/Karlheinzniebuhr/LiquidityMapperFast",
             "topics": [
@@ -6397,7 +6502,7 @@
             ],
             "category": "trading",
             "created_at": "2026-10-05T19:26:42Z",
-            "pushed_at": "2026-12-18T10:49:29Z"
+            "pushed_at": "2026-12-18T20:43:02Z"
         },
         {
             "full_name": "srelens/srelens",
@@ -6510,27 +6615,6 @@
             "pushed_at": "2026-09-14T06:48:17Z"
         },
         {
-            "full_name": "DipperPol/quant-formulas-trading",
-            "description": "Quant formulas for trading, plug into Claude Code, Grok & any AI: Kelly, Black-Scholes, Avellaneda-Stoikov, Almgren-Chriss, Deflated Sharpe, risk parity. 49 functions, 42 tests, 1-command install.",
-            "description_th": "เครื่องมือเทรด/การเงิน — เทรด · โมเดล AI ชั้นนำ (เขียนด้วย Python)",
-            "language": "Python",
-            "stargazers_count": 185,
-            "forks_count": 45,
-            "html_url": "https://github.com/DipperPol/quant-formulas-trading",
-            "topics": [
-                "algorithmic-trading",
-                "market-making",
-                "options-pricing",
-                "python",
-                "quant",
-                "quantitative-finance",
-                "trading"
-            ],
-            "category": "trading",
-            "created_at": "2026-12-10T10:02:07Z",
-            "pushed_at": "2026-12-10T10:18:43Z"
-        },
-        {
             "full_name": "cellarloon/sui-move-sniper-bot-trading-x64",
             "description": "Sui Move Sniper Bot, Sui Move Sniper Bot Trading Bot, Sui Move Sniper Bot Sniper Bot Copy Trade MEV CLI, Sui Move Sniper Bot Trading Open Source",
             "description_th": "เครื่องมือเทรด/การเงิน — เทรด · เครื่องมือบรรทัดคำสั่ง · บอท · โอเพนซอร์ส (เขียนด้วย TypeScript)",
@@ -6569,7 +6653,7 @@
             "description": "Free MT5 expert advisor for XAUUSD scalping with built in risk management and a session filter. Installs in one click on Windows.",
             "description_th": "เครื่องมือเทรด/การเงิน — ฟรี",
             "language": "-",
-            "stargazers_count": 175,
+            "stargazers_count": 176,
             "forks_count": 88,
             "html_url": "https://github.com/classinspectorseam/mt5-gold-scalper-ea",
             "topics": [
